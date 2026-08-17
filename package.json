@@ -1,0 +1,24 @@
+{
+  "name": "codex-token-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Codex Desktop token, cache-efficiency, and quota tracker with a CLI, a JSON API, and a live-refreshing HTTP dashboard.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mundaneb3at/codex-token-tracker.git"
+  },
+  "bin": {
+    "codex-token-tracker": "bin/codex-token-tracker.js"
+  },
+  "scripts": {
+    "test": "node tests/tracker.test.js",
+    "report": "node src/tracker.js",
+    "report:all": "node src/tracker.js --all",
+    "quota": "node src/tracker.js --quota",
+    "quota:compact": "node src/tracker.js --quota --compact",
+    "quota:watch": "node src/tracker.js --quota --watch",
+    "quota:codex": "node src/codex-with-quota.js",
+    "serve": "node src/tracker.js --serve --port=4269"
+  }
+}
