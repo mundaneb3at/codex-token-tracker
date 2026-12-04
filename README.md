@@ -1,5 +1,11 @@
 # Codex Token Tracker
 
+<!-- mobile-diagram -->
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagram-mobile-dark.svg">
+  <img src="docs/diagram-mobile-light.svg" width="360" alt="Token report from synthetic records">
+</picture></p>
+
 A zero-dependency Node.js service that turns [OpenAI Codex CLI](https://github.com/openai/codex)'s
 local session logs into usable operational data: a **live HTTP dashboard**, a **JSON API** for
 scripting, and a **CLI report** for the terminal — all served from one small `http.createServer`
